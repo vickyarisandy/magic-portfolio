@@ -1,10 +1,10 @@
-import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work, Music } from "@/types";
+import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/types";
 import { Line, Logo, Row, Text } from "@once-ui-system/core";
 
 const person: Person = {
   firstName: "Vicky",
   lastName: "Arisandy",
-  name: `Vicky Arisandy`,
+  name: "Vicky Arisandy",
   role: "IT Engineer",
   avatar: "/images/avatar.jpg",
   email: "vickyarisandy5@gmail.com",
@@ -14,7 +14,7 @@ const person: Person = {
 
 const newsletter: Newsletter = {
   display: true,
-  title: <>Subscribe to {person.firstName}'s Newsletter</>,
+  title: <>Subscribe to {person.firstName}&apos;s Newsletter</>,
   description: <>My weekly newsletter about creativity and engineering</>,
 };
 
@@ -65,7 +65,7 @@ const home: Home = {
   },
   subline: (
     <>
-      I'm Vicky, a design engineer at{" "}
+      I&apos;m Vicky, a design engineer at{" "}
       <Logo
         dark
         icon="/trademarks/wordmark-dark.svg"
@@ -293,13 +293,4 @@ const gallery: Gallery = {
   ],
 };
 
-const music: Music = {
-  path: "/music",
-  label: "Music",
-  title: `Projects – ${person.name}`,
-  description: `Design and dev projects by ${person.name}`,
-  // Create new project pages by adding a new .mdx file to app/blog/posts
-  // All projects will be listed on the /home and /work routes
-};
-
-export { person, social, newsletter, home, about, blog, work, gallery, music };
+export { person, social, newsletter, home, about, blog, work, gallery };

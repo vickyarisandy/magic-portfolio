@@ -21,7 +21,6 @@ const routes: RoutesConfig = {
   "/work": true,
   "/blog": true,
   "/gallery": false,
-  "/music": true,
 };
 
 const display: DisplayConfig = {

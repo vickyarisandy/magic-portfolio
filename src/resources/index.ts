@@ -8,7 +8,6 @@ export {
   blog,
   work,
   gallery,
-  music,
 } from "./content";
 
 export {
