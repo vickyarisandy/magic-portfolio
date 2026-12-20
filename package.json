@@ -1,8 +1,7 @@
-
 {
   "name": "@once-ui-system/magic-portfolio",
   "version": "2.3.0",
- "scripts": {
+  "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -15,8 +14,10 @@
     "@once-ui-system/core": "^1.4.27",
     "classnames": "^2.5.1",
     "cookie": "^1.0.2",
+    "dotenv": "^18.0.10",
     "gray-matter": "^4.0.3",
     "lint-staged": "^16.1.5",
+    "mysql2": "^3.27.0",
     "next": "^15.3.1",
     "next-mdx-remote": "^5.0.0",
     "react": "19.0.0",
