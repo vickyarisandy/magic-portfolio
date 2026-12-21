@@ -21,13 +21,27 @@ const RouteGuard: React.FC<RouteGuardProps> = ({ children }) => {
 
   useEffect(() => {
     const performChecks = async () => {
-      setLoading(true);
-      setIsRouteEnabled(false);
-      setIsPasswordRequired(false);
-      setIsAuthenticated(false);
+  setLoading(true);
+
+  // Admin menggunakan autentikasi tersendiri.
+  if (pathname?.startsWith("/admin")) {
+    setIsRouteEnabled(true);
+    setIsPasswordRequired(false);
+    setIsAuthenticated(true);
+    setLoading(false);
+    return;
+  }
+
+  setIsRouteEnabled(false);
+  setIsPasswordRequired(false);
+  setIsAuthenticated(false);
 
       const checkRouteEnabled = () => {
         if (!pathname) return false;
+
+        if (pathname.startsWith("/admin")) {
+          return true;
+        }
 
         if (pathname in routes) {
           return routes[pathname as keyof typeof routes];
